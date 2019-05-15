@@ -1,16 +1,14 @@
-## Testing Setup
+## Testing
 
-With `dnsmasq` handling a new TLD that we use just for testing, for example .anti, you have the following
+With `dnsmasq` handling a new TLD that we use just for testing, for example `.anti`, you have the following
 in `/usr/local/etc/dnsmasq.conf`:
 
 `address=/.anti/127.0.0.1`
 
 Once verified that you can resolve `anything.goes.to.anti`, you need a wildcard certificate for your phishing domain.
 
-
 For testing purposes it's more than enough this awesome tool: [mkcert](https://github.com/FiloSottile/mkcert).
 _"A simple zero-config tool to make locally trusted development certificates with any names you'd like"_
-
 
 Once certificates are sorted, just include them within the configuration file:
 
@@ -41,10 +39,10 @@ and paste in their JSON fields:
 }
 ```
 
-## Public Setup
+## Public
 
 In real life you need a certificate from a public CA unless somehow your targets already trust your custom CA.
-An free option is to use LetsEncrypt. Once you obtained your wildcard certificate, just point the key and certificate material to the config file in the same way as described in the [Testing Setup](#testing-setup).
+A free option is to use LetsEncrypt. Once you obtained your wildcard certificate, just point the key and certificate material to the config file in the same way as described in the [Testing Setup](#testing-setup).
 
 Similarly, `dnsmasq` is not an option, so you will need to tune the DNS Zone file of your phishing domain
 (which you partially already did to get the LetsEncrypt, see `A` record) in order to have
