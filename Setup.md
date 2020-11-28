@@ -1,3 +1,10 @@
+## Requirements
+
+Muraena relies on Redis for data persistence. Redis is expected at tcp://127.0.0.1:6379 (no SSL, no auth).
+
+Once the installation is done, you can start the redis server and Muraena will take care of the remaining.
+
+
 ## Testing
 
 With `dnsmasq` handling a new TLD that we use just for testing, for example `.anti`, you have the following
