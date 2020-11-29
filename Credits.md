@@ -1,14 +1,13 @@
-A shut-out goes to the following Go libraries that helped during development:
+A shut-out goes to the following Go and Node libraries that helped during development of Muraena and Necrobrowser:
   - **reverse proxy**: Go package [net/httputil](https://golang.org/pkg/net/http/httputil/)
   - **crawler**: [Colly](https://github.com/gocolly/colly)
-  - **browser instrumentation**: [ChromeDP](https://github.com/chromedp/chromedp)
   - **extract URLs from strings**: [xurls](https://github.com/mvdan/xurls)
+  - **browser instrumentation**: [Puppeteer](https://github.com/puppeteer/puppeteer)
+  - **puppeteer clustering**: [Puppeteer-Cluster](https://github.com/thomasdondorf/puppeteer-cluster)
 
 
-
-Further, the following people deserve a special thanks:
+Further, the following friends deserve a special thanks:
 
 - [@evilsocket](https://github.com/evilsocket) for being a source of inspiration 🤟🏻
-- [@drk1wi](https://github.com/drk1wi) for bringing to life our previous team idea of handling traffic in the reverse proxy
-- [@kgretzky](https://github.com/kgretzky) for giving us a motivation to make a better solution 😜
+- [@kgretzky](https://github.com/kgretzky) for giving us motivation to make a better solution 😜
 
