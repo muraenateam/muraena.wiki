@@ -2,12 +2,12 @@
 
 Muraena relies on Redis for data persistence. Redis is expected at tcp://127.0.0.1:6379 (no SSL, no auth).
 
-Once the installation is done, you can start the redis server and Muraena will take care of the remaining.
+Once the installation is done, you can start the redis server and Muraena will take care of the rest.
 
 
 ## Testing
 
-With `dnsmasq` handling a new TLD that we use just for testing, for example `.anti`, you have the following
+With `dnsmasq` handling a new TLD that we use just for testing, for example `.muraena`, you have the following
 in `/usr/local/etc/dnsmasq.conf`:
 
 `address=/.muraena/127.0.0.1`
@@ -26,7 +26,6 @@ Once certificates are sorted, just include them within the configuration file:
     certificate = "./config/cert.pem"
     key = "./config/privkey.pem"
     root = "./config/fullchain.pem"
-}
 ```
 
 or Base64 encode the certificates: 
@@ -44,12 +43,11 @@ and paste in their configuration fields:
     certificate = "-----BEGIN CERTIFICATE-----[...]]"
     key = "-----BEGIN RSA PRIVATE KEY-----[...]"
     root = "-----BEGIN CERTIFICATE-----[...]"
-}
 ```
 
 ## Public
 
-In real life you need a certificate from a public CA unless somehow your targets already trust your custom CA.
+In real life you will need a certificate from a public CA, unless your target already has your custom CA as trusted.
 
 A free option is to use LetsEncrypt. Once you obtained your wildcard certificate, just point the key and certificate material to the config file in the same way as described above.
 
